@@ -22,28 +22,31 @@ Une même ruche est visitée par plusieurs apiculteurs au fil de la saison. Enfi
 ---
 
 1. Dictionnaire des données : 
-Donnée                      | Description                               | Type 
-num_adherent                | Numéro unique de l'apiculteur             | Number / Identifiant
-nom_apiculteur              | Nom de famille de l'apiculteur            | String
-prenom_apiculteur           | Prénom de l'apiculteur                    | String
-telephone_apiculteur        | Numéro de téléphone                       | Number
-date_adhesion               | Date d'entrée dans la coopérative         | Date
-code_rucher                 | Code unique du rucher                     | String / Identifiant
-nom_rucher                  | Nom du rucher                             | String
-commune_rucher              | Commune où se situe le rucher             | String
-type_emplacement            | Milieu : forêt, lande, littoral, verger   | String (liste fermée)
-num_ruche                   | Numéro unique peint sur la ruche          | Number
-modele_ruche                | Modèle : Dadant, Langstroth, Warré        | String (liste fermée)
-date_installation           | Date de mise en place de la ruche         | Date
-annee_naissance_reine       | Année de naissance de la reine            | Nombre entier (année)
-date_visite                 | Date à laquelle la visite a lieu          | Date
-observations_visite         | Notes de visite                           | String long
-num_recolte                 | Numéro identifiant la récolte             | Number / Identifiant
-date_recolte                | Date de la récolte                        | Date
-poids_kg                    | Poids récolté en kilogrammes              | Nombre décimal
-code_variete                | Code unique de la variété de miel         | String / Identifiant
-libelle_variete             | Nom de la variété                         | String
-couleur_variete             | Couleur : clair, ambré ou foncé"          | String (liste fermée)
+
+| Donnée                | Description                             | Type                   |
+| --------------------- | --------------------------------------- | ---------------------- |
+| num_adherent \|       | Numéro unique de l'apiculteur           | Number / Identifiant   |
+| nom_apiculteur<br>    | Nom de famille de l'apiculteur          | String                 |
+| prenom_apiculteur     | Prénom de l'apiculteur                  | String                 |
+| telephone_apiculteur  | Numéro de téléphone                     | Number                 |
+| date_adhesion         | Date d'entrée dans la coopérative       | Date                   |
+| code_rucher           | Code unique du rucher                   | String / Identifiant   |
+| nom_rucher            | Nom du rucher \|                        | String                 |
+| commune_rucher        | Commune où se situe le rucher           | String                 |
+| type_emplacement      | Milieu : forêt, lande, littoral, verger | String (liste fermée)  |
+| num_ruche             | Numéro unique peint sur la ruche        | Number                 |
+| modele_ruche          | Modèle : Dadant, Langstroth, Warré      | String (liste fermée)  |
+| date_installation     | Date de mise en place de la ruche       | Date                   |
+| annee_naissance_reine | Année de naissance de la reine          | Nombre entier (année)  |
+| date_visite           | Date à laquelle la visite a lieu        | Date                   |
+| observations_visite   | Notes de visite                         | String long            |
+| num_recolte           | Numéro identifiant la récolte           | Number / Identifiant   |
+| date_recolte          | Date de la récolte                      | Date                   |
+| poids_kg              | Poids récolté en kilogrammes            | Nombre décimal         |
+| code_variete          | Code unique de la variété de miel       | String / Identifiant   |
+| libelle_variete       | Nom de la variété                       | String                 |
+| couleur_variete       | Couleur : clair, ambré ou foncé"        | String (liste fermée)  |
+
 
 2. Règles de gestion (RG) :
 - RG01 | Apiculteur                     | Un apiculteur est identifié par un numéro d'adhérent unique et possède un nom, un prénom, un téléphone et une date d'adhésion.
